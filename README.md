@@ -1,4 +1,4 @@
-# Fewer experts, more customers: an agent-based model of sustainable network organizations
+# Fewer Providers, More Customers? Demand-Gated Entry and Sustainability in Network Organizations: An Agent-Based Model
 
 Replication package of the article. Every result comes from a single agent-based model implemented in Python (`02_modelo/modelo_abm.py`). Parameters are model assumptions, not values calibrated with empirical data.
 
@@ -6,17 +6,17 @@ Replication package of the article. Every result comes from a single agent-based
 
 | Folder | Content |
 |:--|:--|
-| `01_manuscrito/` | **`manuscript_journal_format_en.docx`** (and `.pdf`): the article in the journal template (about 7,200 words in total, 5 tables, 7 figures). `manuscript_en.docx`: the same text without the template. `response_to_reviewers.docx`: point-by-point response to the editorial evaluation. `manuscript_base_en.md`: source text. `plantilla_revista.docx`: journal template. |
 | `02_modelo/` | `modelo_abm.py` (the model; function `simular(rule, complexity, seed, P)`), `experiment_configuration.json` (design of the four experiments). |
 | `03_documentacion/en/` | English documentation: `ODD_protocol.md`, `EXECUTION_GUIDE.md` (and `.docx`), `DATA_DICTIONARY.md`, `TEST_REPORT.md`, `verification_battery_log.txt`, and the documentation tables (roles, agents, parameter dictionary, role transitions, entry-rule components, sustainability criteria, verification log, extreme conditions, qualitative patterns, test results) as CSV files. The files directly in `03_documentacion/` are the Spanish source tables read by the scripts. |
 | `04_datos/crudos/` | Raw results of every experiment (one row per run) and detailed records (monthly series, role transitions, provider summaries, customer events). |
-| `04_datos/detallados/` | Provider-month panel for all 600 runs of the main experiment. |
 | `04_datos/limpios/` | Run summaries with the six sustainability criteria. |
+| `04_datos_detallados/detallados/` | Provider-month panel for all 600 runs of the main experiment. |
 | `05_analisis/` | Scripts (numbered by pipeline step), `run_all.py`, `requirements.txt`. |
-| `06_figuras/en/` | Figures with English labels (PNG 300 dpi and SVG with editable text), used by the manuscript and the supplementary material. `05_figuras.py` first draws them with the code's Spanish labels and `16_figuras_ingles.py` relabels them in English. |
 | `07_tablas/` | Analysis tables (CSV). |
-| `08_suplementario/` | **`supplementary_material.docx`** (and `.md`): Parts A–H, Tables S1–S32, Figures S1–S11. |
-| `MANIFEST_SHA256.txt` | SHA-256 checksums of every data and model file. |
+| `09_revision_analisis/` | Scripts, tables and figures added in the revision (monthly operating zones, provider income risk, stability contrasts, Wilson intervals of sustainable shares, referral-probability sensitivity; Tables S33–S37 and Figure S12). See its `README.md`. |
+| `MANIFEST_SHA256.txt` | SHA-256 checksums of every file in `02_modelo/`, `04_datos/` and `04_datos_detallados/`. |
+
+The pipeline writes figures to `06_figuras/` and builds the manuscript and supplementary-material documents in `01_manuscrito/` and `08_suplementario/`. These generated folders are not stored in this repository: the article and its supplementary material are distributed with the submission. The simulations, analyses, tables and figures can be recreated with `run_all.py`; the steps that assemble the Word documents (`13_`, `15_` and `17_*.py`) also need manuscript source files that are not included in this package.
 
 ## Experiments
 

@@ -61,7 +61,7 @@ def run(name, args):
 
 def manifest():
     lines = []
-    for carpeta in ["04_datos", "02_modelo"]:
+    for carpeta in ["04_datos", "04_datos_detallados", "02_modelo"]:
         for base, _, files in sorted(os.walk(os.path.join(RAIZ, carpeta))):
             for f in sorted(files):
                 ruta = os.path.join(base, f)

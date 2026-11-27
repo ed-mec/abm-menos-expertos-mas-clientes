@@ -526,7 +526,7 @@ def main(lang="es"):
     set_text(P[1], TITULO_ES if lang == "es" else TITULO_EN)
     set_text(P[2], TITULO_EN if lang == "es" else TITULO_ES)   # título en el otro idioma, en cursiva
     if lang == "en":
-        P[5].runs[1].text = " Universidad Nacional de Colombia, Sede La Paz, Colombia."
+        P[5].runs[1].text = " [Affiliation withheld for blind review]."
         for k in (6, 7):   # afiliaciones de los coautores: pendientes (no se conocen)
             for rr in P[k].runs[1:]:
                 rr.text = ""
@@ -534,16 +534,12 @@ def main(lang="es"):
             rr.font.highlight_color = WD_COLOR_INDEX.YELLOW
         for rr in P[8].runs[1:]:
             rr.text = ""
-        rr = P[8].add_run("Corresponding author: ebeleno@unal.edu.co"); rr.font.size = Pt(10); rr.font.name = TNR
+        rr = P[8].add_run("Corresponding author: [withheld for blind review]"); rr.font.size = Pt(10); rr.font.name = TNR
         for hp in doc.sections[0].header.paragraphs:
             for hr in hp.runs:
                 if hr.text == "Journal Name":
                     hr.text = "DecisionTech Review"
-    for r in P[4].runs:      # autores, tal como los completó el autor en su versión
-        if r.text == "Paula Zuluaga":
-            r.text = "Paula Zuluaga Arango"
-        elif r.text == "Oscar ":
-            r.text = "Oscar Eduardo Meza Aguirre "
+    # Author names are not stored in this package (blind review); complete them in the template if needed.
     # Abstract: se reemplaza el párrafo de ejemplo por los cinco apartados estructurados
     abs_par = P[12]
     etiquetas = P[13:18]
@@ -628,9 +624,9 @@ def main(lang="es"):
         cons.h1(titulo)
     if lang == "en":
         cons.h1("Contribution statement")
-        cons.parrafo_texto("Following the CRediT taxonomy: Edinson Beleno Ardila: conceptualization, methodology, software, "
+        cons.parrafo_texto("Following the CRediT taxonomy: the first author contributed conceptualization, methodology, software, "
                            "validation, formal analysis, investigation, data curation, visualization and writing – original draft. "
-                           "Paula Zuluaga Arango and Oscar Eduardo Meza Aguirre: conceptualization, methodology, validation, "
+                           "the other authors contributed conceptualization, methodology, validation, "
                            "supervision and writing – review and editing.")
     cons.h1(L["datos_titulo"])
     bl = bloques_de(por_titulo[L["datos_md"]][1])

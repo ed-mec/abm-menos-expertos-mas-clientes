@@ -1,0 +1,7 @@
+complejidad,arquitectura,c1_demanda_atendida,c2_satisfaccion,c3_ingreso_sostenible,c4_sin_sobrecarga_cronica,c5_sin_infrautilizacion_cronica,c6_margen_positivo,sostenible_conjunto
+alta,A,1.0,0.9,0.01,0.99,0.04,1.0,0.0
+alta,B,0.17,0.23,0.99,0.05,0.99,1.0,0.02
+alta,C,0.8,0.88,0.97,0.14,1.0,1.0,0.13
+baja,A,1.0,1.0,0.0,1.0,0.06,1.0,0.0
+baja,B,0.22,0.44,0.97,0.17,1.0,1.0,0.1
+baja,C,0.97,1.0,0.89,0.94,1.0,1.0,0.84

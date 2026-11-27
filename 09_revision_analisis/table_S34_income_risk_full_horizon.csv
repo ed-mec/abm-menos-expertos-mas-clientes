@@ -1,0 +1,7 @@
+Service,Rule,Providers who held the role (mean per run),Not eligible in months 49–60 (%),Mean monthly income < 320 m.u. (%),Mean monthly income ≥ 480 m.u. (%),Later entrants only: ≥ 480 m.u. (%),Final-window eligible: ≥ 480 m.u. (%) [Table 3],Exits for lack of customers (mean per run)
+simple,A,84.6,57.7,87.0,1.3,0.0,6,49.4
+simple,B,26.1,47.6,3.8,74.5,78.4,83,0.4
+simple,C,24.0,16.1,9.3,54.6,41.3,65,0.4
+complex,A,72.1,67.3,86.8,4.2,0.0,25,49.0
+complex,B,16.2,26.1,8.2,61.4,59.4,85,0.7
+complex,C,18.6,21.6,9.4,57.3,48.2,75,0.6

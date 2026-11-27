@@ -1,0 +1,10 @@
+﻿Transición,Condición,Arquitecturas,Causa registrada
+Potencial → Cliente,Adopción orgánica (prob. mensual) o referencia convertida,Todas,adopción orgánica / referencia
+Cliente → Referente,Realiza una referencia (prob. creciente con satisfacción > 0.5),Todas,recomienda
+Referente → Cliente,3 meses sin referir,Todas,deja de referir
+Cliente/Referente → Aprendiz,"Interesado, postula y es aceptado. A: inmediato. B: vacantes bajo el objetivo, mejor competencia inicial. C: presión de demanda (util. ≥ 80% y demanda no atendida ≥ 5%, media 3 meses) y margen ≥ 0; hasta 3 cupos","A, B, C (regla distinta)",aceptado en entrenamiento
+Aprendiz → Proveedor experto,Entrenamiento completo y certificación aprobada; A: sin condición adicional; B: cupo bajo el objetivo; C: mismas condiciones de demanda/utilización/margen que la admisión,"A, B, C (regla distinta)",cumple condiciones de ingreso
+Aprendiz → Cliente,"No aprueba la certificación, o espera más de 6 meses sin ingresar (no vuelve a postular)","A, B, C",no aprobó certificación / espera excesiva
+Proveedor experto → Inactivo,"Salida por subutilización, sobrecarga u otra causa (probabilidades dependientes de brecha de ingresos y rachas)","A, B, C (misma regla)",subutilización / sobrecarga / otra
+Cliente/Referente/Aprendiz → Inactivo,Abandono del cliente por insatisfacción o tras solicitud abandonada,Todas,insatisfacción/abandono
+Inactivo → Potencial,Reactivación de clientes inactivos (los ex-proveedores no se reactivan),Todas,reactivación

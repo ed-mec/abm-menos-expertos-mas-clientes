@@ -1,0 +1,17 @@
+﻿Métrica,Complejidad,A,B,C,ε² (KW)
+Ingresos de la plataforma (u.m.),alta,"76,185 (66,108–86,341)","89,693 (81,298–97,489)","91,677 (80,268–103,344)",0.53
+Ingresos de la plataforma (u.m.),baja,"104,867 (94,076–113,044)","92,964 (86,263–99,302)","113,808 (103,622–122,476)",0.72
+Gasto en entrenamiento (u.m.),alta,"18,740 (14,895–22,700)","4,155 (895–9,215)","6,475 (4,385–8,320)",0.77
+Gasto en entrenamiento (u.m.),baja,"14,633 (12,000–17,610)","4,532 (2,395–6,710)","4,369 (3,000–6,005)",0.67
+Gasto en referencias (u.m.),alta,"6,422 (5,049–7,726)","7,308 (6,172–8,351)","7,405 (5,898–8,351)",0.22
+Gasto en referencias (u.m.),baja,"7,738 (7,275–8,126)","8,375 (7,649–8,955)","8,194 (7,725–8,601)",0.43
+Margen operativo acumulado (u.m.),alta,"51,023 (41,999–60,516)","78,230 (65,714–87,443)","77,796 (66,330–88,876)",0.65
+Margen operativo acumulado (u.m.),baja,"82,496 (70,164–91,507)","80,057 (72,467–87,946)","101,244 (90,731–109,874)",0.64
+Crecimiento de clientes (final/inicial),alta,1.75 (1.50–2.05),1.95 (1.55–2.35),2.15 (1.69–2.52),0.35
+Crecimiento de clientes (final/inicial),baja,2.12 (1.88–2.38),1.87 (1.62–2.23),2.31 (2.04–2.57),0.54
+"Inestabilidad de proveedores (CV, meses 37-60)",alta,0.109 (0.054–0.179),0.086 (0.000–0.267),0.092 (0.049–0.140),0.11
+"Inestabilidad de proveedores (CV, meses 37-60)",baja,0.090 (0.047–0.149),0.143 (0.058–0.219),0.078 (0.025–0.150),0.31
+Crecimiento atribuible a referencias,alta,0.789 (0.713–0.850),0.833 (0.781–0.885),0.832 (0.769–0.883),0.20
+Crecimiento atribuible a referencias,baja,0.865 (0.836–0.896),0.873 (0.838–0.908),0.878 (0.848–0.914),0.08
+Simulaciones sostenibles (criterios conjuntos),alta,0.000 (0.000–0.000),0.020 (0.000–0.000),0.130 (0.000–1.000),—
+Simulaciones sostenibles (criterios conjuntos),baja,0.000 (0.000–0.000),0.100 (0.000–1.000),0.840 (0.000–1.000),—

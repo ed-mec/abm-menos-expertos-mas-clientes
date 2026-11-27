@@ -1,0 +1,5 @@
+Component,Model parameter,Levels,Value under A / B / C,Levels in the factorial experiment
+Supply control,gate,"A: open (all candidates accepted and admitted); B: fixed core (places only below K0); C: demand-conditioned (use ≥ 0.80, unserved demand ≥ 0.05, margin ≥ 0, 3-month means; ≤ 3 places per month)",A / B / C,"A, B, C"
+Candidate selection,seleccion,orden: order of application; competencia: highest initial competence first (no effect under open supply control),orden / competencia / competencia,"orden, competencia"
+Training length,entren,corto: 35% of the standard length; estandar: 3 months (simple) or 8 months (complex),corto / estandar / estandar,"corto, estandar"
+Certification threshold,umbral,"Minimum certified competence (plus U(−0.05, 0.05) noise)",0.25 / 0.55 / 0.55,"0.25, 0.55"

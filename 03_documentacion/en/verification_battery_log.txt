@@ -1,0 +1,30 @@
+[OK] Prueba 1: Consistencia de roles -> 23110 trayectorias revisadas; roles inválidos=0; transiciones/cadenas inválidas=0; inconsistencias proveedor-rol=0
+[OK] Prueba 2: Conservación de la capacidad -> 19953 registros proveedor-mes; violaciones=0
+[OK] Prueba 3: Conservación de la demanda -> 120 corridas; servicios>solicitudes en 0; identidad de conservación rota en 0
+[OK] Prueba 4: Lógica de entrada universal -> tasa de aceptación A: sistema saturado=1.000 (utilización 0.60), sistema holgado=1.000 (utilización 0.22); tasa de aceptación C: 0.014 vs 0.000
+[OK] Prueba 5: Lógica de núcleo fijo -> máximo=12, mínimo=1, media de activos=11.28; % de meses con activos >= objetivo-3: 96.3%
+[OK] Prueba 6: Lógica de entrada condicionada -> 353 ingresos revisados; violaciones de condiciones=0; entrenamiento incompleto=0
+[OK] Prueba 7: Respuesta a la sobrecarga -> K0=4/12/40 (meses 1-12): espera=0.54/0.00/0.00; no atendida=0.49/0.01/0.00; satisfacción=0.42/0.69/0.70; error máx. de recálculo de calidad=0.0e+00 (657 proveedor-meses con carga>1)
+[OK] Prueba 8: Respuesta a la subutilización -> utilización (K0=12/30/60)=0.95/0.56/0.48; ingreso mediano=606/351/282; salidas por subutilización=0.5/37.1/91.2
+[OK] Prueba 9: Condición de demanda cero -> 15 corridas; servicios totales=0, compras=0
+[OK] Prueba 10: Condición de referencia cero -> referencias convertidas=0; crecimiento de clientes sin referencias ni adopción orgánica (razón final/inicial)=0.67 (<=1)
+[OK] Prueba 11: Límites de probabilidad -> 60 corridas con parámetros aleatorios amplios; aserciones de rango falladas=0
+[OK] Prueba 12: Reproducibilidad -> misma semilla idéntica=True; semilla distinta produce resultados distintos=True
+[OK] Prueba R1: Medición de la tasa de recompra -> |recompra - esperada| media = 0.014; rango de la tasa de recompra = 0.49-0.89
+[OK] Prueba R2: Plausibilidad del cambio de proveedor -> tasa de cambio de proveedor por solicitud: media=0.40, máxima=0.53
+[OK] Extremo: Demanda cero -> servicios=0
+[OK] Extremo: Demanda muy alta (x3) -> utilización B=0.97; no atendida B=0.17; satisfacción B=0.58; proveedores A/B/C=24.8/11.5/21.3
+[OK] Extremo: Capacidad de proveedor extremadamente alta (1000) -> utilización máx=0.0249; insatisfecha máx=0.000
+[OK] Extremo: Entrenamiento ineficaz (efectividad 0) -> ingresos nuevos A/B/C=47.7/2.5/3.2 (referencia con efectividad 0.5 en tabla principal)
+[OK] Extremo: Umbral de competencia extremadamente estricto (0.99) -> ingresos nuevos A/B/C=59.0/0.0/0.0
+[OK] Extremo: Entrada completamente abierta (interés 100%, postulación 100%) -> ingresos A=258; infrautilización A=1.00; utilización A=0.02
+[OK] Extremo: Sin referencias de clientes -> referencias convertidas=0; clientes finales A/B/C=171/206/208
+[OK] Extremo: Sensibilidad muy alta a la salida de proveedores (x8) -> salidas totales A/B/C=54/34/12; estabilidad (CV) A/B/C=0.31/0.56/0.00
+[OK] Patrón: Mejora de la calidad mediante la experiencia -> r intra-proveedor = 1.00 (n=4133 proveedor-meses)
+[OK] Patrón: Deterioro de la calidad bajo sobrecarga -> con sobrecarga=0.592; sin sobrecarga=0.773
+[OK] Patrón: Crecimiento mediante referencias de clientes satisfechos -> clientes en el mes 24 con prob_ref 0/0.10/0.25 = 194/276/357
+[OK] Patrón: Ingreso de proveedores con la presión de la demanda (arquitectura C) -> ingresos nuevos con demanda 0.7/1.0/1.4 = 3.7/6.2/8.5
+[OK] Patrón: Sobrecarga con oferta pequeña y subutilización con oferta excesiva -> espera con K0=4: 0.54; utilización con K0=60: 0.48
+[OK] Patrón: Menor ingreso mediano cuando la demanda se fragmenta entre demasiados proveedores -> 606>351>282
+
+Resumen: pruebas aprobadas 14 / 14 ; extremos 8 / 8 ; patrones 6 / 6

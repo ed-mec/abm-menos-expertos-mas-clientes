@@ -1,0 +1,70 @@
+﻿Parámetro,Descripción,Unidad,Valores probados,Fuente y justificación,Valor base
+N,Población de personas (clientes potenciales o activos),personas,500,Guía TPI (condiciones iniciales recomendadas),500.0
+T,Horizonte de simulación,meses,60,Guía TPI (horizonte recomendado),60.0
+K0,Proveedores expertos iniciales (y objetivo del núcleo en B),proveedores,5–150 (1%–30% de N),Guía TPI (5–25 según escenario); 12 como valor de referencia (2.4% de N); barrido en el experimento de proporción,12.0
+MAXINIT,Máximo de proveedores iniciales soportados,proveedores,150,Técnico (30% de N),150.0
+frac_clientes_iniciales,Fracción de la población que inicia como cliente,proporción,0.35 (resto: potenciales),Supuesto del modelo,0.35
+nivel_demanda,Multiplicador de la frecuencia de necesidad,razón,0.7 / 1.0 / 1.4,Supuesto del modelo; sensibilidad,1.0
+necesidad_media,"Probabilidad mensual media de necesidad por cliente (Beta acotada, sd 0.19)",prob./mes,0.35,Supuesto del modelo,0.35
+necesidad_conc,Concentración de la distribución de frecuencia (documentativo),—,6,Supuesto del modelo,6.0
+tasa_organica,Adopción orgánica mensual de potenciales,prob./mes,0.002 / 0.006 / 0.015,Supuesto del modelo; sensibilidad (crecimiento de clientes),0.006
+cap_media,Capacidad mensual media por proveedor (uniforme ± cap_rango),servicios/mes,5 / 8 / 12,Supuesto del modelo; sensibilidad,8.0
+cap_rango,Semiamplitud de la capacidad,servicios/mes,2,Supuesto del modelo,2.0
+precio,Precio por servicio,unidades monetarias,100,Supuesto del modelo (escala),100.0
+tarifa,Fracción del precio retenida por la plataforma,proporción,0.20,Supuesto del modelo,0.2
+ingreso_min,Ingreso mensual mínimo esperado por el proveedor,u.m./mes,320 (4 servicios),Supuesto del modelo,320.0
+ingreso_sost,Ingreso mensual considerado sostenible,u.m./mes,480 (6 servicios),Supuesto del modelo,480.0
+costo_entren_mes,Costo de entrenamiento por aprendiz-mes (pagado por la plataforma),u.m.,100,Supuesto del modelo,100.0
+recompensa_ref,Crédito por referencia convertida,u.m.,25,Supuesto del modelo,25.0
+prob_ref,Probabilidad mensual de referencia a máxima satisfacción,prob./mes,0.03 / 0.10 / 0.25,Supuesto del modelo; sensibilidad,0.1
+conv_ref,Probabilidad de que una persona referida adopte el servicio,proporción,0.5,Supuesto del modelo,0.5
+sat_ref,Satisfacción mínima para referir,0–1,0.5,Supuesto del modelo,0.5
+meses_sin_ref,Meses sin referir para dejar de ser referente,meses,3,Supuesto del modelo,3.0
+reactivacion,Probabilidad mensual de que un cliente inactivo vuelva a ser potencial (ex-proveedores excluidos),prob./mes,0.02,Supuesto del modelo,0.02
+interes,Fracción de personas interesadas en ser proveedor,proporción,0.05 / 0.15 / 0.30,Supuesto del modelo; sensibilidad adicional,0.15
+tasa_postulacion,Probabilidad mensual de que una persona interesada postule,prob./mes,0.15,Supuesto del modelo,0.15
+alfa,Peso de la reputación en la utilidad de elección,—,3.0,Supuesto del modelo,3.0
+beta,Peso de la disponibilidad en la utilidad de elección,—,1.0,Supuesto del modelo,1.0
+gamma,Peso de la espera esperada en la utilidad de elección,—,1.0,Supuesto del modelo,1.0
+delta,Bono de continuidad con el proveedor actual,—,0.5,Supuesto del modelo,1.5
+temp,Temperatura de la elección softmax,—,0.5,Supuesto del modelo,0.5
+olas,Olas de asignación dentro del mes,olas,5,Técnico (evita apilamiento simultáneo),5.0
+w1,Peso de la calidad en la satisfacción,—,1.0,Supuesto del modelo,1.0
+w2,Peso de la espera normalizada en la satisfacción,—,0.35,Supuesto del modelo,0.35
+w3,Peso del precio normalizado en la satisfacción,—,0.10,Supuesto del modelo,0.1
+eta,Velocidad de actualización de la satisfacción,—,0.5,Supuesto del modelo,0.5
+sat_inicial,Satisfacción inicial,0–1,0.6,Supuesto del modelo,0.6
+churn_base,Riesgo mensual base de abandono del cliente,prob./mes,0.005,Supuesto del modelo,0.005
+churn_sat,Riesgo adicional máximo por insatisfacción,prob./mes,0.10,Supuesto del modelo,0.1
+churn_abandono,Riesgo adicional tras una solicitud abandonada,prob./mes,0.25,Supuesto del modelo,0.25
+rho_rep,Velocidad de actualización de la reputación,—,0.2,Supuesto del modelo,0.2
+rep_nuevo,Reputación inicial de nuevos proveedores,0–1,0.3 / 0.5 / 0.7,Supuesto del modelo; sensibilidad adicional,0.5
+efect_entren,Efectividad del entrenamiento (fracción de la brecha de competencia cerrada al completarlo),0–1,0.3 / 0.5 / 0.8,Supuesto del modelo; sensibilidad,0.5
+frac_entren_A,Fracción del entrenamiento estándar aplicada en A,proporción,0.35,Supuesto del modelo,0.35
+umbral_comp_A,Umbral de certificación en A,0–1,0.25,Supuesto del modelo,0.25
+umbral_comp,Umbral de certificación en B y C,0–1,0.40 / 0.55 / 0.70,Supuesto del modelo; sensibilidad,0.55
+ruido_cert,Amplitud del ruido de la evaluación de certificación,—,0.10,Supuesto del modelo,0.1
+umbral_util_C,Utilización mínima (media 3 meses) para abrir posiciones en C,proporción,0.80,Supuesto del modelo,0.8
+umbral_demanda_C,Demanda no atendida mínima (media 3 meses) para abrir posiciones en C,proporción,0.02 / 0.05 / 0.10,Supuesto del modelo; sensibilidad,0.05
+k_max_intake,Máximo de cupos nuevos por mes en C,cupos,3,Supuesto del modelo,3.0
+espera_max_cert,Meses máximos que un certificado espera su ingreso,meses,6,Supuesto del modelo,6.0
+umbral_infrautil,Utilización por debajo de la cual el mes cuenta como subutilizado,proporción,0.35,Supuesto del modelo,0.35
+umbral_sobrecarga,Razón de carga por encima de la cual el mes cuenta como sobrecargado,razón,1.2,Supuesto del modelo,1.2
+h_sub,Riesgo mensual máximo de salida por subutilización,prob./mes,0.25,Supuesto del modelo,0.25
+h_sob,Riesgo mensual máximo de salida por sobrecarga,prob./mes,0.20,Supuesto del modelo,0.2
+h_base,Riesgo mensual base de salida por otras causas,prob./mes,0.004,Supuesto del modelo,0.004
+dur_ref,Meses de racha para alcanzar el riesgo máximo,meses,6,Supuesto del modelo,6.0
+comp_prov_media,Competencia media de los proveedores iniciales (Beta acotada),0–1,0.70 (sd 0.08),Supuesto del modelo,0.7
+comp_prov_sd,Desviación estándar de la competencia inicial de proveedores,—,0.08,Supuesto del modelo,0.08
+comp_pers_media,Competencia inicial media de las personas (Beta acotada),0–1,0.35 (sd 0.12),Supuesto del modelo,0.35
+comp_pers_sd,Desviación estándar de la competencia inicial de personas,—,0.12,Supuesto del modelo,0.12
+exp_inicial_prov,Experiencia inicial media de proveedores iniciales (Poisson),servicios,80,Supuesto del modelo,80.0
+mult_lam,Multiplicador del efecto de aprendizaje,razón,0.5 / 1 / 2,Supuesto del modelo; sensibilidad,1.0
+mult_kappa,Multiplicador de la penalización por sobrecarga,razón,0.5 / 1 / 2,Supuesto del modelo; sensibilidad,1.0
+mult_h_salida,Multiplicador de los riesgos de salida de proveedores,razón,1 (8 en condición extrema),Supuesto del modelo; verificación,1.0
+T_req,Meses de entrenamiento estándar,meses,baja: 3 / alta: 8,Supuesto del modelo (contraste de complejidad),8.0
+s_std,Estandarización (calidad garantizada por el protocolo),0–1,baja: 0.5 / alta: 0.0,Supuesto del modelo (contraste de complejidad),0.0
+lam,Efecto de aprendizaje λ (sobre ln(1+servicios)),—,baja: 0.015 / alta: 0.03,Supuesto del modelo (contraste de complejidad),0.03
+kappa,Penalización por sobrecarga κ,—,baja: 0.35 / alta: 0.7,Supuesto del modelo (contraste de complejidad),0.7
+err,Costo de los errores (peso del déficit de calidad en la satisfacción),—,baja: 0.5 / alta: 2.0,Supuesto del modelo (contraste de complejidad),2.0
+q_req,Calidad esperada por el cliente,0–1,baja: 0.55 / alta: 0.7,Supuesto del modelo (contraste de complejidad),0.7

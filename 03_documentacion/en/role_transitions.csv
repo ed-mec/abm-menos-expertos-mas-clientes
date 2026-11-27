@@ -1,0 +1,10 @@
+Transition,Condition,Rules,Recorded cause
+Potential → customer,Organic adoption (monthly probability) or converted referral,All,organic adoption / referral
+Customer → referrer,Makes a referral (probability increasing with satisfaction > 0.5),All,recommends
+Referrer → customer,3 months without referring,All,stops referring
+Customer/referrer → apprentice,"Interested, applies and is accepted according to the supply-control and selection components (Table S5)","A, B, C (different rule)",accepted into training
+Apprentice → expert provider,Training completed and certification passed; admission according to the supply-control component,"A, B, C (different rule)",meets admission conditions
+Apprentice → customer,"Fails certification, or waits more than 6 months without admission (does not apply again)","A, B, C",failed certification / excessive wait
+Expert provider → inactive,"Exit due to under-utilization, overload or other causes (probabilities depending on the income gap and streaks)","A, B, C (same rule)",under-utilization / overload / other
+Customer/referrer/apprentice → inactive,Customer churn due to dissatisfaction or after an abandoned request,All,dissatisfaction / abandonment
+Inactive → potential,Reactivation of inactive customers (former providers are not reactivated),All,reactivation

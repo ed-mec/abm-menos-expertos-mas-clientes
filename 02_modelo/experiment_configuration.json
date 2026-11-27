@@ -1,0 +1,28 @@
+{
+  "model": "02_modelo/modelo_abm.py (Python 3, NumPy); function simular(rule, complexity, seed, P=None)",
+  "rules": {"A": "universal entry", "B": "fixed expert core", "C": "entry conditioned on competence and demand"},
+  "complexity_levels": {"baja": "simple service", "alta": "complex service"},
+  "horizon_months": 60,
+  "summary_window": "last 12 months (months 49-60)",
+  "experiments": {
+    "main": {"script": "05_analisis/02_experimentos.py principal", "rules": ["A", "B", "C"], "complexity": ["baja", "alta"],
+             "replications": 100, "seeds": "1000-1099", "runs": 600,
+             "detailed_records": "provider-month and customer events for the first 10 replications per scenario; full provider-month panel for all runs via 22_datos_detallados.py; role transitions for all runs"},
+    "provider_share": {"script": "05_analisis/02_experimentos.py proporcion", "initial_shares": [0.01, 0.02, 0.05, 0.10, 0.20, 0.30],
+                       "K0": [5, 10, 25, 50, 100, 150], "replications": 40, "seeds": "2000-2039", "runs": 1440,
+                       "note": "under B, K0 is also the target size of the core; under A and C it only sets the initial supply"},
+    "sensitivity": {"script": "05_analisis/02_experimentos.py sensibilidad", "complexity": "alta", "replications": 20, "seeds": "3000-3019", "runs": 1980,
+                    "parameters": {"nivel_demanda": [0.7, 1.0, 1.4], "tasa_organica": [0.002, 0.006, 0.015], "cap_media": [5, 8, 12], "mult_lam": [0.5, 1.0, 2.0],
+                                   "mult_kappa": [0.5, 1.0, 2.0], "efect_entren": [0.3, 0.5, 0.8], "umbral_comp": [0.40, 0.55, 0.70],
+                                   "umbral_demanda_C": [0.02, 0.05, 0.10], "prob_ref": [0.03, 0.10, 0.25], "interes": [0.05, 0.15, 0.30], "rep_nuevo": [0.3, 0.5, 0.7]}},
+    "factorial_components": {"script": "05_analisis/18_experimento_factorial.py", "gate": ["A", "B", "C"], "seleccion": ["orden", "competencia"],
+                             "entren": ["corto", "estandar"], "umbral": [0.25, 0.55], "complexity": ["baja", "alta"], "replications": 100,
+                             "seeds": "1000-1099", "runs": 4800,
+                             "note": "configurations (A, orden, corto, 0.25), (B, competencia, estandar, 0.55) and (C, competencia, estandar, 0.55) reproduce rules A, B and C exactly"}
+  },
+  "total_runs": 8820,
+  "analysis": {"paired_inference": "mean paired difference by seed with 95% percentile bootstrap CI (5,000 resamples), Wilcoxon signed-rank with Holm correction, exact McNemar for joint sustainability (19_inferencia_emparejada.py)",
+               "variance_decomposition": "two-way ANOVA with and without the seed as a block; bootstrap CI of eta-squared resampling seeds; stability across 45 configurations (14_analisis_revision.py)",
+               "factorial": "average causal effect of each component (paired over seeds and the other components) with bootstrap CI; eta-squared by component (20_analisis_factorial.py)",
+               "thresholds": "243 combinations of the five adjustable sustainability thresholds (14_analisis_revision.py)"}
+}

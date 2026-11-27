@@ -1,0 +1,70 @@
+Parameter,Description,Unit,Values tested,Source and justification,Reference value
+N,Population of people (potential or active customers),people,500,Project guide (recommended initial conditions),500.0
+T,Simulation horizon,months,60,Project guide (recommended horizon),60.0
+K0,Initial expert providers (and target size of the fixed core),providers,5–150 (1%–30% of N),Project guide (5–25 depending on scenario); 12 as reference value (2.4% of N); swept in the provider-share experiment,12.0
+MAXINIT,Maximum number of initial providers supported,providers,150,Technical (30% of N),150.0
+frac_clientes_iniciales,Share of the population that starts as customers,share,0.35 (rest: potential customers),Model assumption,0.35
+nivel_demanda,Multiplier of need frequency,ratio,0.7 / 1.0 / 1.4,Model assumption; sensitivity,1.0
+necesidad_media,"Mean monthly probability of need per customer (bounded Beta, sd 0.19)",prob./month,0.35,Model assumption,0.35
+necesidad_conc,Concentration of the need-frequency distribution (documentation only),—,6,Model assumption,6.0
+tasa_organica,Monthly organic adoption of potential customers,prob./month,0.002 / 0.006 / 0.015,Model assumption; sensitivity (customer growth),0.006
+cap_media,Mean monthly capacity per provider (uniform ± cap_rango),services/month,5 / 8 / 12,Model assumption; sensitivity,8.0
+cap_rango,Half-range of capacity,services/month,2,Model assumption,2.0
+precio,Price per service,monetary units,100,Model assumption (scale),100.0
+tarifa,Share of the price kept by the platform,share,0.20,Model assumption,0.2
+ingreso_min,Minimum monthly income expected by a provider,m.u./month,320 (4 services),Model assumption,320.0
+ingreso_sost,Monthly income regarded as sufficient,m.u./month,480 (6 services),Model assumption,480.0
+costo_entren_mes,Training cost per apprentice-month (paid by the platform),m.u.,100,Model assumption,100.0
+recompensa_ref,Reward per converted referral,m.u.,25,Model assumption,25.0
+prob_ref,Monthly referral probability at maximum satisfaction,prob./month,0.03 / 0.10 / 0.25,Model assumption; sensitivity,0.1
+conv_ref,Probability that a referred person adopts the service,share,0.5,Model assumption,0.5
+sat_ref,Minimum satisfaction for referring,0–1,0.5,Model assumption,0.5
+meses_sin_ref,Months without referring before ceasing to be a referrer,months,3,Model assumption,3.0
+reactivacion,Monthly probability that an inactive customer becomes potential again (former providers excluded),prob./month,0.02,Model assumption,0.02
+interes,Share of people interested in becoming providers,share,0.05 / 0.15 / 0.30,Model assumption; additional sensitivity,0.15
+tasa_postulacion,Monthly probability that an interested person applies,prob./month,0.15,Model assumption,0.15
+alfa,Weight of reputation in choice utility,—,3.0,Model assumption,3.0
+beta,Weight of availability in choice utility,—,1.0,Model assumption,1.0
+gamma,Weight of expected waiting in choice utility,—,1.0,Model assumption,1.0
+delta,Continuity bonus for the current provider,—,1.5,Model assumption (raised from 0.5 to 1.5 after verification test R2),1.5
+temp,Softmax choice temperature,—,0.5,Model assumption,0.5
+olas,Allocation waves within the month,waves,5,Technical (avoids simultaneous piling),5.0
+w1,Weight of quality in satisfaction,—,1.0,Model assumption,1.0
+w2,Weight of normalized waiting in satisfaction,—,0.35,Model assumption,0.35
+w3,Weight of normalized price in satisfaction,—,0.10,Model assumption,0.1
+eta,Speed of satisfaction updating,—,0.5,Model assumption,0.5
+sat_inicial,Initial satisfaction,0–1,0.6,Model assumption,0.6
+churn_base,Baseline monthly customer churn risk,prob./month,0.005,Model assumption,0.005
+churn_sat,Maximum additional risk due to dissatisfaction,prob./month,0.10,Model assumption,0.1
+churn_abandono,Additional risk after an abandoned request,prob./month,0.25,Model assumption,0.25
+rho_rep,Speed of reputation updating,—,0.2,Model assumption,0.2
+rep_nuevo,Initial reputation of new providers,0–1,0.3 / 0.5 / 0.7,Model assumption; additional sensitivity,0.5
+efect_entren,Training effectiveness (share of the competence gap closed by complete training),0–1,0.3 / 0.5 / 0.8,Model assumption; sensitivity,0.5
+frac_entren_A,Share of standard training applied under short training (rule A),share,0.35,Model assumption,0.35
+umbral_comp_A,Certification threshold under rule A,0–1,0.25,Model assumption,0.25
+umbral_comp,Certification threshold under rules B and C,0–1,0.40 / 0.55 / 0.70,Model assumption; sensitivity,0.55
+ruido_cert,Amplitude of the certification noise,—,0.10,Model assumption,0.1
+umbral_util_C,Minimum utilization (3-month mean) for opening positions under demand-conditioned entry,share,0.80,Model assumption,0.8
+umbral_demanda_C,Minimum unserved demand (3-month mean) for opening positions under demand-conditioned entry,share,0.02 / 0.05 / 0.10,Model assumption; sensitivity,0.05
+k_max_intake,Maximum new places per month under demand-conditioned entry,places,3,Model assumption,3.0
+espera_max_cert,Maximum months a certified apprentice waits for admission,months,6,Model assumption,6.0
+umbral_infrautil,Utilization below which a month counts as under-utilized,share,0.35,Model assumption,0.35
+umbral_sobrecarga,Load ratio above which a month counts as overloaded (exit streak),ratio,1.2,Model assumption,1.2
+h_sub,Maximum monthly exit risk due to under-utilization,prob./month,0.25,Model assumption,0.25
+h_sob,Maximum monthly exit risk due to overload,prob./month,0.20,Model assumption,0.2
+h_base,Baseline monthly exit risk for other causes,prob./month,0.004,Model assumption,0.004
+dur_ref,Streak months needed to reach the maximum risk,months,6,Model assumption,6.0
+comp_prov_media,Mean competence of initial providers (bounded Beta),0–1,0.70 (sd 0.08),Model assumption,0.7
+comp_prov_sd,Standard deviation of initial provider competence,—,0.08,Model assumption,0.08
+comp_pers_media,Mean initial competence of people (bounded Beta),0–1,0.35 (sd 0.12),Model assumption,0.35
+comp_pers_sd,Standard deviation of people's initial competence,—,0.12,Model assumption,0.12
+exp_inicial_prov,Mean initial experience of initial providers (Poisson),services,80,Model assumption,80.0
+mult_lam,Multiplier of the learning effect,ratio,0.5 / 1 / 2,Model assumption; sensitivity,1.0
+mult_kappa,Multiplier of the overload penalty,ratio,0.5 / 1 / 2,Model assumption; sensitivity,1.0
+mult_h_salida,Multiplier of provider exit risks,ratio,1 (8 in an extreme condition),Model assumption; verification,1.0
+T_req,Months of standard training,months,simple: 3 / complex: 8,Model assumption (complexity contrast),8.0
+s_std,Standardization (quality guaranteed by the protocol),0–1,simple: 0.5 / complex: 0.0,Model assumption (complexity contrast),0.0
+lam,Learning effect λ (on ln(1 + services)),—,simple: 0.015 / complex: 0.03,Model assumption (complexity contrast),0.03
+kappa,Overload penalty κ,—,simple: 0.35 / complex: 0.7,Model assumption (complexity contrast),0.7
+err,Cost of errors (weight of the quality shortfall in satisfaction),—,simple: 0.5 / complex: 2.0,Model assumption (complexity contrast),2.0
+q_req,Quality expected by customers,0–1,simple: 0.55 / complex: 0.7,Model assumption (complexity contrast),0.7

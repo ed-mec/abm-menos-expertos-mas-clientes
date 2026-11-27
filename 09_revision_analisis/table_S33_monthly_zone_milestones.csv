@@ -1,0 +1,7 @@
+Service,Rule,Overload ≥3 m: runs (%),"Overload onset, median month [IQR]",Overload ≥12 m: runs (%),Lack ≥3 m: runs (%),"Lack onset, median month [IQR]",Lack ≥12 m: runs (%),First overload exit: median month (runs %),First lack exit: median month (runs %),Month 60: overload / balance / lack (%),Onset with 2- / 6-month windows (adverse zone)
+simple,A,0,—,0,100,4 [4–4],100,32 (1),7 (100),0 / 34 / 66,4 / 4
+simple,B,100,22 [19–26],100,5,2 [1–2],0,32 (100),9 (26),70 / 30 / 0,22 / 24
+simple,C,100,20 [17–22],11,5,2 [1–2],0,30 (41),38 (36),8 / 92 / 0,19 / 20
+complex,A,0,—,0,100,5 [4–5],100,38 (3),8 (100),0 / 19 / 81,5 / 5
+complex,B,99,30 [24–34],77,14,3 [2–4],1,48 (76),9 (47),79 / 19 / 2,27 / 33
+complex,C,99,24 [20–28],24,12,3 [2–4],0,39 (48),8 (41),43 / 57 / 0,22.5 / 26

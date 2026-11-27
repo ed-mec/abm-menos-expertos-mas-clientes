@@ -1,0 +1,121 @@
+complexity,contrast,metric,label,ace,ci95_low,ci95_high
+simple,Supply control: fixed core (B) vs open (A),utilizacion,Capacity use (%),42.624345953977866,41.337908294476314,43.91905627599863
+simple,Supply control: fixed core (B) vs open (A),ingreso_mediano,Median provider income (m.u.),278.0313798701299,269.1594987824675,287.19533238636365
+simple,Supply control: fixed core (B) vs open (A),salidas_subutilizacion,Exits for lack of customers,-40.88125,-42.356375,-39.436125000000004
+simple,Supply control: fixed core (B) vs open (A),gini_ingreso,Income Gini,-0.1455393147795,-0.15414832425247946,-0.13701475001563643
+simple,Supply control: fixed core (B) vs open (A),prop_gana_sostenible,Providers with sufficient income (%),77.35215479292566,75.1982341015823,79.5435785442153
+simple,Supply control: fixed core (B) vs open (A),calidad_recibida,Quality received (0-1),-0.11715314198117843,-0.12950733147046778,-0.10558334183324468
+simple,Supply control: fixed core (B) vs open (A),satisfaccion,Satisfaction (1-5 scale),-0.7287465812828056,-0.7651702948524575,-0.694241969186044
+simple,Supply control: fixed core (B) vs open (A),clientes_activos,Active customers (month 60),-42.43875,-46.463843749999995,-38.181999999999995
+simple,Supply control: fixed core (B) vs open (A),margen_operativo,Operating margin (m.u.),-1101.0125,-2263.87859375,108.3159375000002
+simple,Supply control: fixed core (B) vs open (A),sostenible,Sustainable runs (%),7.5,4.496875000000001,10.875
+simple,Supply control: demand-conditioned (C) vs open (A),utilizacion,Capacity use (%),30.579508738900778,29.470785886048017,31.65379257450238
+simple,Supply control: demand-conditioned (C) vs open (A),ingreso_mediano,Median provider income (m.u.),205.26744949494952,197.42845499639256,213.46347655122656
+simple,Supply control: demand-conditioned (C) vs open (A),salidas_subutilizacion,Exits for lack of customers,-40.71,-42.240187500000005,-39.23375
+simple,Supply control: demand-conditioned (C) vs open (A),gini_ingreso,Income Gini,-0.12030520569838005,-0.12932725992819455,-0.11133447916357156
+simple,Supply control: demand-conditioned (C) vs open (A),prop_gana_sostenible,Providers with sufficient income (%),56.43571585863696,53.98365933115056,58.80109541870359
+simple,Supply control: demand-conditioned (C) vs open (A),calidad_recibida,Quality received (0-1),0.0027619108797733503,0.0007959331123092525,0.0046126488043039555
+simple,Supply control: demand-conditioned (C) vs open (A),satisfaccion,Satisfaction (1-5 scale),-0.062649200538925,-0.07263035507450706,-0.052782422762558116
+simple,Supply control: demand-conditioned (C) vs open (A),clientes_activos,Active customers (month 60),28.04375,26.24984375,29.83125
+simple,Supply control: demand-conditioned (C) vs open (A),margen_operativo,Operating margin (m.u.),18478.96875,17344.2909375,19604.01484375
+simple,Supply control: demand-conditioned (C) vs open (A),sostenible,Sustainable runs (%),75.75,70.25,80.875
+simple,Supply control: demand-conditioned (C) vs fixed core (B),utilizacion,Capacity use (%),-12.044837215077077,-13.177934110981312,-10.896267428565041
+simple,Supply control: demand-conditioned (C) vs fixed core (B),ingreso_mediano,Median provider income (m.u.),-72.7639303751804,-80.07089723124099,-65.583683982684
+simple,Supply control: demand-conditioned (C) vs fixed core (B),salidas_subutilizacion,Exits for lack of customers,0.17125,0.07375,0.265
+simple,Supply control: demand-conditioned (C) vs fixed core (B),gini_ingreso,Income Gini,0.025234109081119973,0.019850054615049094,0.030669037461187654
+simple,Supply control: demand-conditioned (C) vs fixed core (B),prop_gana_sostenible,Providers with sufficient income (%),-20.916438934288703,-23.424634640476114,-18.544450061770032
+simple,Supply control: demand-conditioned (C) vs fixed core (B),calidad_recibida,Quality received (0-1),0.11991505286095176,0.1085632784170969,0.13154633368368607
+simple,Supply control: demand-conditioned (C) vs fixed core (B),satisfaccion,Satisfaction (1-5 scale),0.6660973807438806,0.630811903704201,0.7017210011484775
+simple,Supply control: demand-conditioned (C) vs fixed core (B),clientes_activos,Active customers (month 60),70.4825,66.4536875,74.548875
+simple,Supply control: demand-conditioned (C) vs fixed core (B),margen_operativo,Operating margin (m.u.),19579.98125,18590.204999999998,20554.69890625
+simple,Supply control: demand-conditioned (C) vs fixed core (B),sostenible,Sustainable runs (%),68.25,62.0,74.25
+simple,Selection: competence vs order of application (gates B and C),utilizacion,Capacity use (%),0.8215646867520694,0.1892438721432897,1.414617115549086
+simple,Selection: competence vs order of application (gates B and C),ingreso_mediano,Median provider income (m.u.),8.188652597402596,2.075363726551221,14.486714015151517
+simple,Selection: competence vs order of application (gates B and C),salidas_subutilizacion,Exits for lack of customers,0.01125,-0.07125,0.095
+simple,Selection: competence vs order of application (gates B and C),gini_ingreso,Income Gini,-0.002669269621562143,-0.005975128647694503,0.0008483700559469985
+simple,Selection: competence vs order of application (gates B and C),prop_gana_sostenible,Providers with sufficient income (%),1.8965401324560112,0.26150910981975006,3.528103445363686
+simple,Selection: competence vs order of application (gates B and C),calidad_recibida,Quality received (0-1),0.019123658668387486,0.012040789509975874,0.025639347885629202
+simple,Selection: competence vs order of application (gates B and C),satisfaccion,Satisfaction (1-5 scale),0.06298699127964548,0.0452796345390341,0.08148621464784736
+simple,Selection: competence vs order of application (gates B and C),clientes_activos,Active customers (month 60),3.375,0.9809375,6.0081562500000025
+simple,Selection: competence vs order of application (gates B and C),margen_operativo,Operating margin (m.u.),2121.16875,1699.12640625,2583.0396875
+simple,Selection: competence vs order of application (gates B and C),sostenible,Sustainable runs (%),0.75,-3.625,5.0
+simple,Training: standard vs short,utilizacion,Capacity use (%),-1.9972392543342503,-2.518447726465104,-1.503101280805117
+simple,Training: standard vs short,ingreso_mediano,Median provider income (m.u.),-8.85282708032708,-12.207493626743629,-5.422777056277051
+simple,Training: standard vs short,salidas_subutilizacion,Exits for lack of customers,3.805833333333333,3.5733124999999992,4.0475208333333335
+simple,Training: standard vs short,gini_ingreso,Income Gini,0.008501673828372011,0.005924549122269551,0.011092197561723905
+simple,Training: standard vs short,prop_gana_sostenible,Providers with sufficient income (%),-2.1456923410955566,-3.0776825986062035,-1.1822709726827518
+simple,Training: standard vs short,calidad_recibida,Quality received (0-1),0.02155849244262177,0.017815866177943382,0.025471182953181307
+simple,Training: standard vs short,satisfaccion,Satisfaction (1-5 scale),0.0486211410444223,0.03815697026731577,0.05921836515292795
+simple,Training: standard vs short,clientes_activos,Active customers (month 60),-9.248333333333335,-10.467604166666666,-8.022375
+simple,Training: standard vs short,margen_operativo,Operating margin (m.u.),-4322.329166666666,-4559.477291666666,-4093.8459374999993
+simple,Training: standard vs short,sostenible,Sustainable runs (%),5.500000000000001,3.166666666666667,7.916666666666666
+simple,Certification threshold: 0.55 vs 0.25,utilizacion,Capacity use (%),1.6826460754735004,1.4499258172097136,1.9172490793531463
+simple,Certification threshold: 0.55 vs 0.25,ingreso_mediano,Median provider income (m.u.),13.98785113035113,12.228657227032228,15.693380802068306
+simple,Certification threshold: 0.55 vs 0.25,salidas_subutilizacion,Exits for lack of customers,-4.984166666666667,-5.213354166666668,-4.7666458333333335
+simple,Certification threshold: 0.55 vs 0.25,gini_ingreso,Income Gini,-0.015696039578577875,-0.017124393188325586,-0.014302519390952381
+simple,Certification threshold: 0.55 vs 0.25,prop_gana_sostenible,Providers with sufficient income (%),1.4776188364266292,0.9888589148663153,1.979445687401614
+simple,Certification threshold: 0.55 vs 0.25,calidad_recibida,Quality received (0-1),0.0017610724479770795,-0.0005095433873013285,0.0035838192301869388
+simple,Certification threshold: 0.55 vs 0.25,satisfaccion,Satisfaction (1-5 scale),-0.0004302189078811469,-0.0063306210849664105,0.0042751307326401936
+simple,Certification threshold: 0.55 vs 0.25,clientes_activos,Active customers (month 60),1.2966666666666669,0.4931666666666669,1.9533750000000005
+simple,Certification threshold: 0.55 vs 0.25,margen_operativo,Operating margin (m.u.),586.0208333333334,455.37385416666666,711.396041666667
+simple,Certification threshold: 0.55 vs 0.25,sostenible,Sustainable runs (%),0.8333333333333336,-0.5000000000000001,2.166666666666667
+complex,Supply control: fixed core (B) vs open (A),utilizacion,Capacity use (%),35.43764000454612,33.92174426636544,36.868113547667406
+complex,Supply control: fixed core (B) vs open (A),ingreso_mediano,Median provider income (m.u.),261.942895021645,248.61201790223666,274.12495116341995
+complex,Supply control: fixed core (B) vs open (A),salidas_subutilizacion,Exits for lack of customers,-32.84625,-33.97625,-31.701125
+complex,Supply control: fixed core (B) vs open (A),gini_ingreso,Income Gini,-0.18827224661849246,-0.1965989738417389,-0.17988777099443842
+complex,Supply control: fixed core (B) vs open (A),prop_gana_sostenible,Providers with sufficient income (%),55.46934975269217,53.0698069619247,57.74003851075881
+complex,Supply control: fixed core (B) vs open (A),calidad_recibida,Quality received (0-1),-0.07513618236745773,-0.08657545060608754,-0.06574699835000236
+complex,Supply control: fixed core (B) vs open (A),satisfaccion,Satisfaction (1-5 scale),-0.3956141045324133,-0.4238385709015224,-0.36877472607074563
+complex,Supply control: fixed core (B) vs open (A),clientes_activos,Active customers (month 60),-20.125,-25.52796875,-15.04859375
+complex,Supply control: fixed core (B) vs open (A),margen_operativo,Operating margin (m.u.),31961.325,30520.532499999998,33346.033125
+complex,Supply control: fixed core (B) vs open (A),sostenible,Sustainable runs (%),-5.5,-8.25,-2.875
+complex,Supply control: demand-conditioned (C) vs open (A),utilizacion,Capacity use (%),28.083640647526444,26.962116286213096,29.183633530332653
+complex,Supply control: demand-conditioned (C) vs open (A),ingreso_mediano,Median provider income (m.u.),221.25348124098124,210.56275225468977,231.49866910173165
+complex,Supply control: demand-conditioned (C) vs open (A),salidas_subutilizacion,Exits for lack of customers,-32.905,-34.03884375,-31.73740625
+complex,Supply control: demand-conditioned (C) vs open (A),gini_ingreso,Income Gini,-0.15777494859728458,-0.16433918296643713,-0.15058366747864732
+complex,Supply control: demand-conditioned (C) vs open (A),prop_gana_sostenible,Providers with sufficient income (%),43.187711621731296,41.44448772821142,44.947938848075275
+complex,Supply control: demand-conditioned (C) vs open (A),calidad_recibida,Quality received (0-1),-0.03080942245853082,-0.0354233871253045,-0.026814560755873552
+complex,Supply control: demand-conditioned (C) vs open (A),satisfaccion,Satisfaction (1-5 scale),-0.196072413926619,-0.2119832229552904,-0.18081336969414863
+complex,Supply control: demand-conditioned (C) vs open (A),clientes_activos,Active customers (month 60),4.04875,-1.7379999999999998,9.377812500000001
+complex,Supply control: demand-conditioned (C) vs open (A),margen_operativo,Operating margin (m.u.),31837.05,30236.23421875,33410.0653125
+complex,Supply control: demand-conditioned (C) vs open (A),sostenible,Sustainable runs (%),18.125,13.5,22.87812500000001
+complex,Supply control: demand-conditioned (C) vs fixed core (B),utilizacion,Capacity use (%),-7.353999357019669,-8.214554856728398,-6.418549245855118
+complex,Supply control: demand-conditioned (C) vs fixed core (B),ingreso_mediano,Median provider income (m.u.),-40.68941378066378,-46.75804103535354,-34.07681750541125
+complex,Supply control: demand-conditioned (C) vs fixed core (B),salidas_subutilizacion,Exits for lack of customers,-0.05875,-0.14878124999999998,0.03
+complex,Supply control: demand-conditioned (C) vs fixed core (B),gini_ingreso,Income Gini,0.030497298021207903,0.02559158502648304,0.035052508403875096
+complex,Supply control: demand-conditioned (C) vs fixed core (B),prop_gana_sostenible,Providers with sufficient income (%),-12.281638130960888,-13.956171479972879,-10.496823736401307
+complex,Supply control: demand-conditioned (C) vs fixed core (B),calidad_recibida,Quality received (0-1),0.0443267599089269,0.03555412966078076,0.05596629113979374
+complex,Supply control: demand-conditioned (C) vs fixed core (B),satisfaccion,Satisfaction (1-5 scale),0.19954169060579427,0.17369274039702148,0.22818663460954153
+complex,Supply control: demand-conditioned (C) vs fixed core (B),clientes_activos,Active customers (month 60),24.17375,18.611124999999998,29.55884375
+complex,Supply control: demand-conditioned (C) vs fixed core (B),margen_operativo,Operating margin (m.u.),-124.275,-887.4595312499999,615.8565625000001
+complex,Supply control: demand-conditioned (C) vs fixed core (B),sostenible,Sustainable runs (%),23.625,19.25,28.125
+complex,Selection: competence vs order of application (gates B and C),utilizacion,Capacity use (%),0.9282105694886323,0.46826507720469557,1.4269008820277742
+complex,Selection: competence vs order of application (gates B and C),ingreso_mediano,Median provider income (m.u.),4.25805014430014,-0.5376168380230959,8.844718118686867
+complex,Selection: competence vs order of application (gates B and C),salidas_subutilizacion,Exits for lack of customers,-0.25375,-0.3375,-0.1725
+complex,Selection: competence vs order of application (gates B and C),gini_ingreso,Income Gini,-0.010466085195209094,-0.013202911059099312,-0.007714342821731701
+complex,Selection: competence vs order of application (gates B and C),prop_gana_sostenible,Providers with sufficient income (%),2.7633989677333335,1.4658463073707129,4.2084021785318235
+complex,Selection: competence vs order of application (gates B and C),calidad_recibida,Quality received (0-1),0.01778146407052782,0.012540207288666595,0.022877196396514334
+complex,Selection: competence vs order of application (gates B and C),satisfaccion,Satisfaction (1-5 scale),0.07726084260567047,0.05889876942709226,0.0942443430075812
+complex,Selection: competence vs order of application (gates B and C),clientes_activos,Active customers (month 60),19.69875,16.35609375,23.068875000000002
+complex,Selection: competence vs order of application (gates B and C),margen_operativo,Operating margin (m.u.),3586.3125,3195.888125,4004.7629687500003
+complex,Selection: competence vs order of application (gates B and C),sostenible,Sustainable runs (%),9.625,6.125,13.125
+complex,Training: standard vs short,utilizacion,Capacity use (%),-3.463025732795886,-4.064247156188136,-2.9114976970620297
+complex,Training: standard vs short,ingreso_mediano,Median provider income (m.u.),-19.016052188552194,-24.085278559403562,-14.150935455747955
+complex,Training: standard vs short,salidas_subutilizacion,Exits for lack of customers,3.795833333333333,3.4733125,4.105833333333333
+complex,Training: standard vs short,gini_ingreso,Income Gini,0.005187834636759955,0.002068485474361857,0.008506567309815456
+complex,Training: standard vs short,prop_gana_sostenible,Providers with sufficient income (%),-5.098776158062702,-6.292537515121169,-3.993548885371944
+complex,Training: standard vs short,calidad_recibida,Quality received (0-1),0.026198015651713553,0.021205367367132893,0.03124284491067718
+complex,Training: standard vs short,satisfaccion,Satisfaction (1-5 scale),0.12644423396063342,0.11182716330680564,0.14126494041501872
+complex,Training: standard vs short,clientes_activos,Active customers (month 60),9.5675,6.0024375,12.897520833333331
+complex,Training: standard vs short,margen_operativo,Operating margin (m.u.),-10088.35,-10664.50625,-9530.132604166665
+complex,Training: standard vs short,sostenible,Sustainable runs (%),-9.916666666666664,-12.916666666666664,-6.916666666666669
+complex,Certification threshold: 0.55 vs 0.25,utilizacion,Capacity use (%),5.936872755241138,5.5363784667674745,6.351772863341774
+complex,Certification threshold: 0.55 vs 0.25,ingreso_mediano,Median provider income (m.u.),50.51977753727754,46.47931195887446,54.66455633718133
+complex,Certification threshold: 0.55 vs 0.25,salidas_subutilizacion,Exits for lack of customers,-7.5875,-7.829166666666667,-7.350833333333332
+complex,Certification threshold: 0.55 vs 0.25,gini_ingreso,Income Gini,-0.04697880949341378,-0.04931428969780803,-0.04471046315337065
+complex,Certification threshold: 0.55 vs 0.25,prop_gana_sostenible,Providers with sufficient income (%),7.908659043073681,7.1422157688321875,8.719913996033085
+complex,Certification threshold: 0.55 vs 0.25,calidad_recibida,Quality received (0-1),-0.005169732111589651,-0.007372860197061424,-0.003494112892142947
+complex,Certification threshold: 0.55 vs 0.25,satisfaccion,Satisfaction (1-5 scale),-0.005506237909065466,-0.011712193846623578,0.00028805268619043446
+complex,Certification threshold: 0.55 vs 0.25,clientes_activos,Active customers (month 60),12.217499999999998,10.387062499999999,13.838333333333335
+complex,Certification threshold: 0.55 vs 0.25,margen_operativo,Operating margin (m.u.),2047.1166666666663,1777.2152083333335,2286.5596875
+complex,Certification threshold: 0.55 vs 0.25,sostenible,Sustainable runs (%),3.2500000000000004,1.6666666666666665,4.916666666666668

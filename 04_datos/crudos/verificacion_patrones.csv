@@ -1,0 +1,7 @@
+﻿patron,esperado,observado,estado
+Mejora de la calidad mediante la experiencia,correlación intra-proveedor positiva entre ln(1+experiencia) y calidad (meses sin sobrecarga),r intra-proveedor = 1.00 (n=4133 proveedor-meses),Aprobada
+Deterioro de la calidad bajo sobrecarga,calidad media en proveedor-meses con sobrecarga>30% < sin sobrecarga,con sobrecarga=0.592; sin sobrecarga=0.773,Aprobada
+Crecimiento mediante referencias de clientes satisfechos,más probabilidad de referencia => más clientes en el mes 24,clientes en el mes 24 con prob_ref 0/0.10/0.25 = 194/276/357,Aprobada
+Ingreso de proveedores con la presión de la demanda (arquitectura C),más ingresos nuevos cuando sube la demanda,ingresos nuevos con demanda 0.7/1.0/1.4 = 3.7/6.2/8.5,Aprobada
+Sobrecarga con oferta pequeña y subutilización con oferta excesiva,ver pruebas 7 y 8,espera con K0=4: 0.54; utilización con K0=60: 0.48,Aprobada
+Menor ingreso mediano cuando la demanda se fragmenta entre demasiados proveedores,ingreso mediano decrece con la oferta (K0=12>30>60),606>351>282,Aprobada

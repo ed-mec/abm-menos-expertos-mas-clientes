@@ -1,0 +1,1 @@
+En 22 de 24 comparaciones el caso queda dentro del rango habitual (entre el percentil 5 y el 95 de las 100 simulaciones del mismo escenario). Quedan fuera: C: clientes activos (por debajo); C: satisfacción del cliente (por debajo).

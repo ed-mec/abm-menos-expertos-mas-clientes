@@ -1,0 +1,9 @@
+﻿condicion,esperado,observado,estado
+Demanda cero,sin servicios ni ventas; el modelo no falla,servicios=0,Aprobada
+Demanda muy alta (x3),B: utilización >0.90 y demanda no atendida >10%; conservación intacta; C y A reaccionan aumentando proveedores,utilización B=0.97; no atendida B=0.17; satisfacción B=0.58; proveedores A/B/C=24.8/11.5/21.3,Aprobada
+Capacidad de proveedor extremadamente alta (1000),espera y demanda insatisfecha nulas; utilización <5% (a priori: capacidad 1000 con pocos proveedores restantes),utilización máx=0.0249; insatisfecha máx=0.000,Aprobada
+Entrenamiento ineficaz (efectividad 0),más reprobados en B/C; competencia de nuevos ingresos menor,ingresos nuevos A/B/C=47.7/2.5/3.2 (referencia con efectividad 0.5 en tabla principal),Aprobada
+Umbral de competencia extremadamente estricto (0.99),sin ingresos en B ni C; A sin cambio,ingresos nuevos A/B/C=59.0/0.0/0.0,Aprobada
+"Entrada completamente abierta (interés 100%, postulación 100%)",A: ingreso masivo y subutilización extrema; sin violar límites,ingresos A=258; infrautilización A=1.00; utilización A=0.02,Aprobada
+Sin referencias de clientes,crecimiento solo orgánico; 0% atribuible a referencias,referencias convertidas=0; clientes finales A/B/C=171/206/208,Aprobada
+Sensibilidad muy alta a la salida de proveedores (x8),más salidas y menor estabilidad de proveedores,salidas totales A/B/C=54/34/12; estabilidad (CV) A/B/C=0.31/0.56/0.00,Aprobada

@@ -1,0 +1,8 @@
+﻿Dimensión,A. Entrada universal,B. Núcleo experto fijo,C. Entrada condicionada por competencia y demanda
+Regla de acceso a entrenamiento,Todo cliente interesado que postula es aceptado de inmediato.,Solo se acepta un número de aprendices igual a las vacantes hasta completar el objetivo fijo.,Se aceptan aprendices solo si hay presión de demanda (utilización y demanda no atendida altas) y margen no negativo; máximo 3 cupos por mes.
+Selección de candidatos,Ninguna (orden de llegada).,Mayor competencia inicial primero.,Mayor competencia inicial primero.
+Entrenamiento,Mínimo (35% de las horas estándar).,Estándar (3 meses en baja / 8 en alta complejidad).,Estándar (3 meses en baja / 8 en alta complejidad).
+Umbral de certificación,Bajo (0.25).,0.55.,0.55.
+Condición de ingreso al certificarse,Ninguna: entra al aprobar.,Que haya un cupo por debajo del objetivo (reemplazo).,"Utilización ≥ 80%, demanda no atendida ≥ 5% (media de 3 meses) y margen operativo ≥ 0."
+Tamaño de la oferta,Determinado por el interés de los clientes; sin control.,Fijo (objetivo = proveedores iniciales).,Adaptativo a la presión de la demanda.
+Elemento común a las tres,"Misma población, misma regla de elección del cliente, misma política de referencias, misma regla de salida y mismo orden de eventos.",,

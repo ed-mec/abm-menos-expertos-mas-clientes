@@ -1,0 +1,9 @@
+﻿Indicador,A caso,A prom.,B caso,B prom.,C caso,C prom.
+Clientes activos (mes 60),316,336,427,416,425,401
+Proveedores activos (mes 60),18,"18,0",11,"11,4",11,"11,4"
+Uso de la capacidad de los proveedores (%),"47,9","43,2","89,6","89,3","85,8","85,4"
+Demanda no atendida (%),"2,4","0,8","3,8","5,4","3,6","5,5"
+Satisfacción del cliente (escala 1 a 5),"3,86","3,82","4,16","4,04","4,08","3,91"
+Ingreso mediano del proveedor (u.m. por mes),184,225,853,855,820,831
+Proveedores que salen por falta de clientes (en 60 meses),60,"54,1",4,"1,6",2,"1,2"
+Margen operativo acumulado (u.m.),48 840,55 603,101 175,102 383,97 910,95 264

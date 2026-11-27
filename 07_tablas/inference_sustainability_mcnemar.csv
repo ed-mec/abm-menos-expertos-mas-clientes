@@ -1,0 +1,7 @@
+complexity,comparison,share_first,share_second,diff,ci95_low,ci95_high,discordant_first_only,discordant_second_only,mcnemar_exact_p
+simple,A - B,0.0,0.1,-0.1,-0.16,-0.05,0,10,0.001953125
+simple,A - C,0.0,0.84,-0.84,-0.91,-0.76,0,84,1.0339757656912846e-25
+simple,B - C,0.1,0.84,-0.74,-0.83,-0.65,1,75,2.0381730293306602e-21
+complex,A - B,0.0,0.02,-0.02,-0.05,0.0,0,2,0.5
+complex,A - C,0.0,0.13,-0.13,-0.2,-0.07,0,13,0.000244140625
+complex,B - C,0.02,0.13,-0.11,-0.18,-0.05,1,12,0.00341796875

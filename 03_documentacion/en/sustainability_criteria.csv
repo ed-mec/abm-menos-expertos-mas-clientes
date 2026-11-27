@@ -1,0 +1,7 @@
+Dimension,Criterion,Rule (months 49–60),Rationale
+Customers,C1 Demand served,Unserved demand in the month ≤ 10%,"90% service level; above it, the network enters the overload zone of the provider-share experiment"
+Customers,C2 Satisfaction,Mean satisfaction ≥ 0.65 (3.6 on the 1–5 scale),Above the level at which churn risk rises (0.55 = 3.2) and above initial satisfaction (0.60 = 3.4)
+Providers,C3 Sufficient income,≥ 50% of providers with mean monthly income ≥ 480 m.u. (6 services),1.5 times the income below which the exit probability rises (320 m.u.); required of the typical provider
+Providers,C4 No chronic overload,≤ 25% of provider-months with load > 1,"Occasional overload (1 month in 4) is tolerated, sustained overload is not"
+Providers,C5 No chronic lack of customers,≤ 20% of provider-months with utilization < 0.35,0.35 is the utilization below which the model accumulates exit pressure
+Organization,C6 Positive margin,Cumulative operating margin > 0,The organization covers training and referral rewards

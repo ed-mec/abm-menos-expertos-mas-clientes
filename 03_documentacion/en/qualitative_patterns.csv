@@ -1,0 +1,7 @@
+Qualitative pattern,Expected result,Observed result,Status
+Quality improves with experience,Positive within-provider correlation between ln(1 + experience) and quality (months without overload),within-provider r = 1.00 (n=4133 provider-months),Passed
+Quality deteriorates under overload,Mean quality in provider-months with overload > 30% below that without overload,with overload=0.592; without overload=0.773,Passed
+Growth through referrals by satisfied customers,Higher referral probability ⇒ more customers in month 24,customers in month 24 with prob_ref 0/0.10/0.25 = 194/276/357,Passed
+Provider entry under demand pressure (rule C),More new entries when demand rises,new entries with demand 0.7/1.0/1.4 = 3.7/6.2/8.5,Passed
+Overload with small supply and under-utilization with excessive supply,See tests 7 and 8,waiting with K0 = 4: 0.54; utilization with K0 = 60: 0.48,Passed
+Lower median income when demand is fragmented among too many providers,Median income decreases with supply (K0 = 12 > 30 > 60),606>351>282,Passed

@@ -1,0 +1,10 @@
+# Versions used to produce the results in the package (Python 3.13.16).
+# The model itself only needs numpy (and scipy for one summary statistic); the others are for analysis and documents.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+tabulate==0.10.0
+python-docx==1.2.0
+# External tools for the documents: pandoc 3.1 (manuscript and supplement); LibreOffice only to export PDF copies.

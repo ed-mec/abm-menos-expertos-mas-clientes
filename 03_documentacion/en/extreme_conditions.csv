@@ -1,0 +1,9 @@
+Extreme condition,Expected result,Observed result,Status
+Zero demand,No services or sales; the model does not fail,services=0,Passed
+Very high demand (×3),B: utilization > 0.90 and unserved demand > 10%; conservation intact; C and A respond by increasing providers,utilization B=0.97; unserved B=0.17; satisfaction B=0.58; providers A/B/C=24.8/11.5/21.3,Passed
+Extremely high provider capacity (1000),Waiting and unmet demand zero; utilization < 5%,maximum utilization=0.0249; maximum unmet=0.000,Passed
+Ineffective training (effectiveness 0),More failures under B/C; lower competence of new entrants,new entries A/B/C=47.7/2.5/3.2 (reference with effectiveness 0.5 in the main table),Passed
+Extremely strict competence threshold (0.99),No entries under B or C; A unchanged,new entries A/B/C=59.0/0.0/0.0,Passed
+"Completely open entry (100% interest, 100% application)",A: massive entry and extreme under-utilization without violating bounds,entries A=258; under-utilization A=1.00; utilization A=0.02,Passed
+No customer referrals,Only organic growth; 0% due to referrals,converted referrals=0; final customers A/B/C=171/206/208,Passed
+Very high sensitivity of provider exit (×8),More exits and lower provider stability,total exits A/B/C=54/34/12; stability (CV) A/B/C=0.31/0.56/0.00,Passed
